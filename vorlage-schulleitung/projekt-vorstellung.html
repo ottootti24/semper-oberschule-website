@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projektvorstellung Schüler-Website – Vorlage für die Schulleitung</title>
+  <meta name="description" content="Vorlage und Vorschläge zur Vorstellung des Projekts Schüler-Website bei der Schulleitung der Semper Oberschule Dresden: Domain, Impressum, DSGVO, Organisation, Freigabeprozesse.">
+  <link rel="icon" type="image/png" href="../assets/img/semper-logo.png">
+  <style>
+    :root { --ink: #1c2b33; --soft: #51606a; --line: #d5dde2; --accent: #0f766e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: #f2f4f5; line-height: 1.6; font-size: 16.5px; }
+    .page { max-width: 800px; margin: 2rem auto; background: #fff; padding: 3rem 3.2rem; box-shadow: 0 2px 14px rgba(0,0,0,.08); }
+    .doc-head { border-bottom: 3px solid var(--ink); padding-bottom: 1.2rem; margin-bottom: 1.6rem; display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
+    .doc-head .kicker { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin: .4rem 0 .2rem; }
+    h2 { font-size: 1.25rem; margin: 2.2rem 0 .6rem; padding-top: .4rem; border-top: 2px solid var(--ink); }
+    h2 .nr { color: var(--accent); margin-right: .5rem; }
+    h3 { font-size: 1.02rem; margin: 1.2rem 0 .4rem; }
+    p, li { color: #2a3740; }
+    .meta { font-size: .85rem; color: var(--soft); }
+    table { width: 100%; border-collapse: collapse; margin: .8rem 0 1.2rem; font-size: .95rem; }
+    th, td { border: 1px solid var(--line); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+    th { background: #eef3f4; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+    .box { border: 1px solid var(--line); border-left: 4px solid var(--accent); background: #f6faf9; padding: 1rem 1.2rem; margin: 1rem 0; }
+    .box strong { color: var(--accent); }
+    .checklist { list-style: none; padding-left: 0; }
+    .checklist li { padding-left: 1.7rem; position: relative; margin-bottom: .45rem; }
+    .checklist li::before { content: "☐"; position: absolute; left: 0; color: var(--accent); }
+    .num-list { padding-left: 1.4rem; }
+    .num-list li { margin-bottom: .45rem; }
+    .signature-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2.5rem; }
+    .signature-line { border-top: 1px solid var(--ink); padding-top: .3rem; font-size: .85rem; color: var(--soft); }
+    .footer-note { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; font-size: .85rem; color: var(--soft); }
+    a { color: var(--accent); }
+    @media print {
+      body { background: #fff; font-size: 11.5pt; }
+      .page { box-shadow: none; margin: 0; max-width: none; padding: 0; }
+      h2 { page-break-after: avoid; }
+      table, .box { page-break-inside: avoid; }
+      a { color: var(--ink); text-decoration: none; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="doc-head">
+      <div>
+        <span class="kicker">Projektvorlage · Schüler-Website</span>
+        <h1>Schüler-Website der Semper Oberschule Dresden</h1>
+        <p class="meta">Vorschläge zur Besprechung mit der Schulleitung · Stand: 27. November 2026 · Vorgelegt von: <em>[Namen der Schülerredaktion]</em></p>
+      </div>
+    </div>
+
+    <div class="box">
+      <strong>Kurzfassung:</strong> Eine Gruppe von Schülern hat eine Website gebaut, die unsere Schule aus Schülersicht zeigt (Schulalltag, Blog, Termine, Informationen für Eltern). Die Website existiert bereits als Arbeitsversion. Wir stellen sie der Schulleitung vor und bitten um Freigabe, eine Betreuungslehrkraft und verbindliche Regeln. <em>Die Seite soll bewusst ein eigenständiges Schülerprojekt sein – getrennt von der offiziellen Schulverwaltungs-Website.</em>
+    </div>
+
+    <h2><span class="nr">1</span>Ausgangslage und Ziel</h2>
+    <p>Ziel ist eine von Schülern gestaltete und gepflegte Website: Sie zeigt den Schulalltag aus unserer Sicht („Ein normaler Tag, minutengetreu"), berichtet in einem Blog über AGs und Ereignisse und beantwortet Elternfragen – damit interessiert sie genau die Zielgruppe, die für Anmeldungen wichtig ist. Alle verbindlichen Informationen (Schulgeld, Anmeldeprozess, offizielle Termine) bleiben auf der offiziellen Website und werden dort nur verlinkt, nie ersetzt.</p>
+    <p>Bisher vorhanden: 12 Designvarianten als Arbeitsstand (u.&nbsp;a. eine seriöse Schülerversion, eine Magazin- und eine Zeitungs-Version), gehostet als unverbindliche Arbeitsversion auf <em>github.com/ottootti24/semper-oberschule-website</em>. Beispielbeiträge sind klar als Beispiele gekennzeichnet. Über die endgültige Variante entscheidet die Redaktion nach Freigabe.</p>
+
+    <h2><span class="nr">2</span>Domain: Vorschläge</h2>
+    <p>Wunsch: Der Name soll <strong>„Semper", „Oberschule" und idealerweise „Dresden"</strong> enthalten und klar erkennen lassen, dass es die Schüler-Seite ist.</p>
+    <table>
+      <tr><th>Vorschlag</th><th>Vorteile</th><th>Zu bedenken</th></tr>
+      <tr>
+        <td><strong>A. schueler.semper-schulen.de</strong><br>(Subdomain des Trägers)</td>
+        <td>Kostenlos, rechtlich sauber (Träger bleibt Dienstanbieter), sofort einrichtbar, klare Zuordnung zur Schule.</td>
+        <td>Setzt voraus, dass der Träger eine Subdomain einrichtet. <strong>Unsere Empfehlung als erste Anfrage.</strong></td>
+      </tr>
+      <tr>
+        <td><strong>B. semper-oberschule-schueler.de</strong></td>
+        <td>Enthält alle gewünschten Begriffe, klar als Schüler-Seite erkennbar, ca. 10–15 €/Jahr.</td>
+        <td>Eigene Domain → Schule/Träger (oder Förderverein) sollte Inhaber sein, nicht ein Schüler.</td>
+      </tr>
+      <tr>
+        <td><strong>C. semper-oberschule-dresden.de</strong></td>
+        <td>Vollständiger Schulname.</td>
+        <td>Verwechslungsgefahr mit der offiziellen Website – nur sinnvoll mit klarer Kennzeichnung „Schülerprojekt".</td>
+      </tr>
+      <tr>
+        <td><strong>D. semper-schueler-dresden.de</strong></td>
+        <td>Alle drei Begriffe plus „Schüler", geringe Verwechslungsgefahr.</td>
+        <td>Länger, aber eindeutig.</td>
+      </tr>
+      <tr>
+        <td><strong>E. semper-schueler.de</strong></td>
+        <td>Kurz und prägnant.</td>
+        <td>Ist derzeit vom Schulerhaltungsträger geparkt – ggf. kostenlos zu überlassen. <strong>Im Erstgespräch mit dem Träger erfragen.</strong></td>
+      </tr>
+    </table>
+    <div class="box"><strong>Empfehlung:</strong> Zuerst Option A (Subdomain) beim Träger anfragen; falls nicht möglich, Option E (geparkte Domain anfragen) oder B kaufen und von der Schule/Förderverein als Inhaber eintragen lassen.</div>
+
+    <h2><span class="nr">3</span>Impressum: Wer steht drin?</h2>
+    <p>Die Seite ist ein Medienangebot und braucht nach den mediendienstrechtlichen Vorschriften (§ 5 DDG, § 18 Abs. 2 MStV) folgende Angaben:</p>
+    <table>
+      <tr><th>Angabe</th><th>Vorschlag</th></tr>
+      <tr><td><strong>Dienstanbieter (§ 5 DDG)</strong></td><td>Bei Subdomain: der Träger (Semper-Schulen gGmbH o. ä.) mit Anschrift. Bei eigener Domain: die Schule bzw. der Träger/Förderverein als Inhaber – <em>nicht ein Schüler</em>.</td></tr>
+      <tr><td><strong>Vertretungsberechtigt</strong></td><td>Schulleitung bzw. Geschäftsführung des Trägers.</td></tr>
+      <tr><td><strong>Inhaltlich verantwortlich (§ 18 Abs. 2 MStV)</strong></td><td>Die Betreuungslehrkraft der Schülerredaktion (empfohlen), ggf. ergänzt um einen verantwortlichen Redakteur der Schülerseite.</td></tr>
+      <tr><td><strong>Kontakt</strong></td><td>Schul-Adresse (Jordanstraße 7, 01099 Dresden) und eine Funktions-E-Mail (z. B. schueler-website@…, weitergeleitet an Betreuungslehrkraft + Redaktion).</td></tr>
+      <tr><td><strong>Technischer Betrieb</strong></td><td>GitHub Pages (kostenfrei) – oder, nach Absprache, Webspace des Trägers.</td></tr>
+    </table>
+    <div class="box"><strong>Wichtig für uns:</strong> Schüler stehen im Impressum nicht als Dienstanbieter. Die redaktionelle Verantwortung trägt formal die Betreuungslehrkraft – wir arbeiten ihr zu und liefern Inhalte.</div>
+
+    <h2><span class="nr">4</span>Rechtliches: Was muss noch auf die Seite?</h2>
+    <ul class="checklist">
+      <li><strong>Datenschutzerklärung</strong> (DSGVO): Zweck der Datenverarbeitung, Hosting-Anbieter, Speicherdauer, Rechte der Betroffenen (Auskunft, Löschung, Beschwerderecht), Kontakt Datenschutzbeauftragter des Trägers, Hinweis auf contactform/Texteinsendungen.</li>
+      <li><strong>Einwilligungen</strong>: Jede namentlich oder erkennbar abgebildete Person (Foto/Video/Audio) braucht eine Einwilligung; bei Minderjährigen die Unterschrift der Sorgeberechtigten. <em>Anliegend unser Formular.</em> Zusätzlich Abgleich mit den bestehenden Foto-Sperrlisten der Schule.</li>
+      <li><strong>Verarbeitungsverzeichnis</strong>: Die Website sollte im Verzeichnis der Verarbeitungstätigkeiten des Trägers ergänzt werden – wir bitten, den Datenschutzbeauftragten einzubinden.</li>
+      <li><strong>Hosting GitHub Pages (USA)</strong>: Datenschutzerklärung muss den Hosting-Anbieter nennen; zu prüfen sind die vom Anbieter bereitgestellten Datenschutzzusagen. Alternative: Hosting beim Träger.</li>
+      <li><strong>Kein Tracking, keine externen Dienste</strong>: Bereits umgesetzt – keine Cookies, keine Google-Fonts, keine Social-Media-Buttons; Videos werden direkt von der Seite geladen, nicht von YouTube.</li>
+      <li><strong>Urheberrechte</strong>: Nur eigene Fotos/Texte der Redaktion; Stock-Fotos der offiziellen Seite werden ersetzt bzw. deren Nutzung geklärt.</li>
+      <li><strong>Kennzeichnung</strong>: Beispiel-Beiträge sind als Beispiele markiert; werbung ist ausgeschlossen.</li>
+      <li><strong>Jugendschutz</strong>: Inhalte prüfen wir anhand der Regeln auf der Rückseite des Presseausweises (keine Gewalt-/Persönlichkeitsverletzungen, keine Prüfungs-/Krankenzimmer-Aufnahmen o. ä.).</li>
+    </ul>
+    <p class="meta"><em>Hinweis: Diese Vorschläge sind eine Arbeitsgrundlage für das Gespräch – die endgültige Fassung legt die Schule gemeinsam mit ihrem Datenschutzbeauftragten fest.</em></p>
+
+    <h2><span class="nr">5</span>Wer verwaltet und aktualisiert die Seite?</h2>
+    <table>
+      <tr><th>Rolle</th><th>Wer</th><th>Aufgaben</th></tr>
+      <tr><td><strong>Schülerredaktion</strong></td><td>4–8 Schüler (Redakteure, Fotografen/Filmer, Webmaster), per Schuljahr neu gewählt/beworben</td><td>Texte, Fotos, Videos und Design erstellen; technische Pflege; Einhaltung der Regeln</td></tr>
+      <tr><td><strong>Betreuungslehrkraft</strong></td><td>z. B. die Medienpädagogik-Fachkraft der Schule (bitte benennen)</td><td>Inhalts- und Bildfreigabe, Impressumsverantwortung, Ansprechperson für Eltern und Schulleitung</td></tr>
+      <tr><td><strong>Schulleitung</strong></td><td>—</td><td>Gesamtfreigabe, Zeichnung der Presseausweise, letzte Instanz bei Beschwerden</td></tr>
+      <tr><td><strong>Technische Zugänge</strong></td><td>max. 2 Webmaster + Betreuungslehrkraft</td><td>Verwaltung der Zugänge mit Zwei-Faktor-Authentifizierung; Zugriffe ehemaliger Schüler werden beim Ausscheiden sofort entfernt</td></tr>
+    </table>
+    <p><strong>Veröffentlichungsrhythmus (Vorschlag):</strong> Redaktionsschluss alle 2 Wochen; Blogbeiträge erscheinen nach Freigabe durch Betreuungslehrkraft; größere Änderungen (neue Seiten, Design) nur nach kurzer Abstimmung mit der Schulleitung.</p>
+
+    <h2><span class="nr">6</span>Freigabeprozess für Fotos und Videos</h2>
+    <ol class="num-list">
+      <li>Aufnahmen entstehen nur durch Schüler <strong>mit gültigem Presseausweis</strong> (anliegend) und nur in Situationen, in denen alle Beteiligten einwilligt haben oder die Aufnahme ohnehin öffentlich ist (z. B. Schulveranstaltung, offener Schulhof).</li>
+      <li>Die Redaktion sichtet das Material und sortiert alles aus, für das eine <strong>Einwilligung fehlt</strong> oder das gegen die Ausweis-Regeln verstößt.</li>
+      <li>Die Betreuungslehrkraft prüft jedes veröffentlichte Bild/Video (Gesichter, Kontext, Einwilligungslage) und gibt es schriftlich oder per Mail frei.</li>
+      <li>Erst nach dieser Freigabe wird veröffentlicht – <strong>4-Augen-Prinzip: kein Schüler veröffentlicht allein</strong>.</li>
+      <li>Wir führen eine einfache <strong>Nachweisliste</strong> (welches Bild, welche Einwilligungen, Freigabe von wem, wann) – auf Wunsch in einem gemeinsamen Ordner.</li>
+      <li>Jede abgebildete Person kann jederzeit Widerspruch einlegen; wir entfernen das Material dann zeitnah.</li>
+    </ol>
+
+    <h2><span class="nr">7</span>Presseausweis und Schüler-Erklärung (anliegend)</h2>
+    <p>Zur Aufnahme-Praxis schlagen wir zwei Instrumente vor:</p>
+    <ul>
+      <li><strong>Presseausweis der Schule</strong> (anliegend als Vorlage): Name, Klasse, Funktion (Fotograf/Redakteur), Foto, Gültigkeit für ein Schuljahr, Unterschrift der Schulleitung. Auf der Rückseite stehen die Aufnahme-Regeln. Der Ausweis macht erkennbar, wer für die Schüler-Website filmt/fotografiert – er ersetzt nicht die Einwilligung der Gefilmten, sondern ist deren Grundlage.</li>
+      <li><strong>Schüler-Erklärung</strong> (anliegend als Formular): Jede Redaktionsmitarbeiterin und jeder Redakteur verpflichtet sich zur Wahrung der Persönlichkeitsrechte, zur Einwilligungs-Pflicht und zur vertraulichen Behandlung; bei Minderjährigen unterschreiben die Sorgeberechtigten. Erst mit dieser Unterschrift gibt es einen Ausweis.</li>
+    </ul>
+
+    <h2><span class="nr">8</span>Unsere Anliegen an die Schulleitung</h2>
+    <ul class="checklist">
+      <li>Projekt grundsätzlich befürworten (Schüler-Website getrennt von der offiziellen Website, mit Verlinkungen dorthin)</li>
+      <li>Eine Betreuungslehrkraft benennen (Vorschlag: Medienpädagogik)</li>
+      <li>Domain klären: Subdomain beim Träger anfragen oder Freigabe für eine eigene Domain (Option B/D)</li>
+      <li>Impressum-Rolle klären: Träger als Dienstanbieter, Betreuungslehrkraft inhaltlich verantwortlich</li>
+      <li>Einbindung des Datenschutzbeauftragten (Datenschutzerklärung + Verarbeitungsverzeichnis)</li>
+      <li>Freigabeprozess (Punkt 6) und Presseausweis-Regeln absegnen</li>
+      <li>Presseausweise zeichnen lassen (Vorlage anliegend)</li>
+      <li>Starttermin festlegen (Vorschlag: Probebetrieb im 2. Schulhalbjahr, regulär ab Schuljahr 2027/28)</li>
+    </ul>
+
+    <div class="signature-row">
+      <div class="signature-line">Datum, Unterschrift Schülerredaktion</div>
+      <div class="signature-line">Datum, Unterschrift Schulleitung</div>
+    </div>
+
+    <p class="footer-note">Anlagen: (1) Schüler-Erklärung <em>einwilligung-schueler.html</em> · (2) Presseausweis-Vorlage <em>presseausweis.html</em> · Arbeitsversion der Website: <a href="https://ottootti24.github.io/semper-oberschule-website/varianten.html">github.io/semper-oberschule-website/varianten.html</a> (12 Designvarianten). Alle drei Dokumente sind im Browser öffn- und druckbar (Strg+P).</p>
+
+  </div>
+</body>
+</html>

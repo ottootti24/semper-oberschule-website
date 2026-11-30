@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presseausweis – Vorlage für die Schülerredaktion</title>
+  <meta name="description" content="Druckvorlage für einen internen Presseausweis der Schüler-Website der Semper Oberschule Dresden: Vorderseite mit Foto- und Unterschriftenfeldern, Rückseite mit Aufnahme-Regeln.">
+  <link rel="icon" type="image/png" href="../assets/img/semper-logo.png">
+  <style>
+    :root { --ink: #1c2b33; --soft: #51606a; --line: #9fb0ba; --accent: #0f766e; --bg: #f6faf9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: #f2f4f5; line-height: 1.55; font-size: 16px; }
+    .wrap { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+    .hint { background: #fff; border: 1px dashed var(--line); padding: .9rem 1.2rem; margin-bottom: 1.4rem; font-size: .9rem; color: var(--soft); }
+    .card { width: 100%; max-width: 720px; margin: 0 auto 2rem; background: #fff; border: 2px solid var(--ink); display: grid; grid-template-columns: 190px 1fr; }
+    .card__photo { background: var(--bg); border-right: 2px solid var(--ink); padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+    .photo-box { width: 130px; height: 160px; border: 1px dashed var(--line); display: flex; align-items: center; justify-content: center; font-size: .78rem; color: var(--soft); text-align: center; }
+    .logo { width: 44px; height: 44px; object-fit: contain; }
+    .card__body { padding: 1.1rem 1.3rem; }
+    .ausweis-label { font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    .card h2 { margin: .2rem 0 .1rem; font-size: 1.05rem; }
+    .card .schule { font-size: .82rem; color: var(--soft); margin-bottom: .8rem; }
+    .fields { font-size: .95rem; }
+    .fields div { margin-bottom: .55rem; }
+    .fields b { display: inline-block; min-width: 92px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+    .fill { display: inline-block; border-bottom: 1px solid var(--line); min-width: 180px; padding: 0 .3rem; }
+    .fill.short { min-width: 110px; }
+    .sig-note { margin-top: .9rem; font-size: .8rem; color: var(--soft); }
+    .rules h3 { margin: 0 0 .6rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; }
+    .rules ol { margin: 0; padding-left: 1.3rem; font-size: .88rem; }
+    .rules li { margin-bottom: .3rem; }
+    .rules .colophon { margin-top: .7rem; font-size: .74rem; color: var(--soft); }
+    @media print {
+      body { background: #fff; }
+      .wrap { max-width: none; margin: 0; padding: 0; }
+      .hint { display: none; }
+      .card { page-break-inside: avoid; margin-bottom: 1.5rem; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <p class="hint">Druckvorlage: pro Schüler einmal ausdrucken, Foto einkleben oder beim Laminieren einlegen, Angaben handschriftlich ergänzen, von der Schulleitung unterschreiben und laminieren. Ausweis-Nr. passend zur Nr. in der Schüler-Erklärung vergeben. <em>Bei Rückfragen: Betreuungslehrkraft der Schüler-Website.</em></p>
+
+    <!-- Vorderseite -->
+    <div class="card">
+      <div class="card__photo">
+        <img class="logo" src="../assets/img/semper-logo.png" alt="Schullogo">
+        <div class="photo-box">Foto<br>(ca. 3 × 4 cm)</div>
+      </div>
+      <div class="card__body">
+        <span class="ausweis-label">Presseausweis · Schüler-Website</span>
+        <h2>Semper Oberschule Dresden</h2>
+        <p class="schule">Jordanstraße 7 · 01099 Dresden · semper-schulen.de</p>
+        <div class="fields">
+          <div><b>Name</b> <span class="fill"></span></div>
+          <div><b>Klasse</b> <span class="fill short"></span> &nbsp; <b>Ausweis-Nr.</b> <span class="fill short"></span></div>
+          <div><b>Funktion</b> <span class="fill">Redakteurin / Redakteur · Fotograf / Filmer</span></div>
+          <div><b>Gültig</b> <span class="fill short">Schuljahr 20__ / __</span></div>
+        </div>
+        <p class="sig-note">Dieser Ausweis berechtigt im Auftrag der Schülerredaktion zu Foto- und Videoaufnahmen in der Schule im Rahmen der Regeln auf der Rückseite. Er ersetzt nicht die Einwilligung der aufgenommenen Personen.</p>
+      </div>
+    </div>
+
+    <!-- Rückseite -->
+    <div class="card">
+      <div class="card__photo" style="justify-content:center">
+        <div class="rules">
+          <h3>Regeln für Aufnahmen</h3>
+          <ol>
+            <li>Immer vorher fragen bzw. Einwilligung einholen; bei Minderjährigen zusätzlich die Sorgeberechtigten.</li>
+            <li>Foto-Sperrlisten der Schule beachten – keine Ausnahmen.</li>
+            <li>Niemals aufnehmen: Prüfungen, Krankenzimmer, Umkleiden, Toiletten, Arzt-/Sanitätsraum, private Gespräche, Streits, Personen in bloßstellenden Situationen.</li>
+            <li>Aufnahmen nur für die Schüler-Website; Veröffentlichung erst nach Freigabe der Betreuungslehrkraft.</li>
+            <li>Auf Wunsch zeigen, löschen oder nicht veröffentlichen – ohne Diskussion.</li>
+            <li>Ausweis bei der Aufnahme sichtbar tragen und auf Nachfrage vorzeigen.</li>
+            <li>Bei Verstößen: Einzug des Ausweises und Konsequenzen laut Schüler-Erklärung.</li>
+          </ol>
+          <p class="colophon">Verlust bitte sofort melden. Der Ausweis bleibt Eigentum der Schule und ist am Schuljahresende zurückzugeben.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
